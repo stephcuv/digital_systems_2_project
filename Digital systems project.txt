@@ -1,0 +1,16 @@
+
+Digital systems project
+
+7 segment aansturen adhv 4 ontvangen bytes van een computer 
+
+uart RX input → 4 bytes ontvangen 
+
+byte opdeling
+byte 1 = segment 1 ….. byte 4 = segment 4
+msb van byte = 1 → 4 LSB zijn pwm waarde van segment
+msb van byte = 0 → 7 LSB binaire waarde van gekozen char
+
+
+
+link naar github repo van project 
+https://github.com/stephcuv/digital_systems_2_project/tree/main
