@@ -52,7 +52,7 @@
         --bijhouden welk segment wordt aangestuurd 
         signal segment_counter      : integer range 0 to 3 := 0;
         
-        signal AN_status            : std_logic_vector (1 downto 0) := "00";
+       -- signal AN_status            : std_logic_vector (1 downto 0) := "00";
         
         signal C_shifted            : std_logic_vector (3 downto 0) := "0000";
         signal current_C            : STD_LOGIC_VECTOR (7 downto 0) := "01100000";
@@ -82,65 +82,55 @@
         
             
         
-        char_case_process : process(segment_counter, C_input, C_shifted,current_C ,AN_status, PWM_value, current_seg_counter, PWM_shifted)
+        C_output_process : process(current_seg_counter,segment_counter,current_C,PWM_shifted)
             begin       
-                    case segment_counter is 
-                        when 0 => 
-                            C_shifted <= C_input(15 downto 12);
-                            PWM_shifted <= PWM_value(15 downto 12);
-                        when 1 =>
-                            C_shifted <= C_input (11 downto 8);
-                            PWM_shifted <= PWM_value(11 downto 8);
-    
-                        when 2 =>
-                            C_shifted <= C_input(7 downto 4);
-                            PWM_shifted <= PWM_value(7 downto 4);
-    
-                        when 3 =>
-                            C_shifted <= C_input(3 downto 0);
-                            PWM_shifted <= PWM_value(3 downto 0);
-                   end case;            
+         
                               
-                    if   current_seg_counter < PWM_shifted then
-                        case segment_counter is 
-                            when 0 => 
-                                AN_status <= "00";
-                                C_output <= current_C;
-                            when 1 =>
-                                AN_status <= "01";
-                                C_output <= current_C;
-            
-                            when 2 =>
-                                AN_status <= "10";
-                                C_output <= current_C;
-        
-                            when 3 =>
-                                AN_status <= "11";
-                                C_output <= current_C;
-        
-                            when others =>
-                                C_output <= "01100000"; --errorcode
-                        end case;
-                        else 
+                    if   current_seg_counter <= PWM_shifted then
+                        C_output <= current_C;
+                     else 
                         C_output <= "11111111";
                     end if;
-                    AN <= AN_status;
-                   
-                   
-                        case C_shifted is
-                        when "0000" => current_C <= "00000011"; -- '0'
-                        when "0001" => current_C <= "10011111"; -- '1'
-                        when "0010" => current_C <= "00100101"; -- '2'
-                        when "0011" => current_C <= "00001101"; -- '3'
-                        when "0100" => current_C <= "10011001"; -- '4'
-                        when "0101" => current_C <= "01001001"; -- '5'
-                        when "0110" => current_C <= "01000001"; -- '6'
-                        when "0111" => current_C <= "00011111"; -- '7'
-                        when "1000" => current_C <= "00000001"; -- '8'
-                        when "1001" => current_C <= "00001001"; -- '9'
-                        when others    => current_C <= "01100000"; --erorrcode
-                        end case;
-                   
+                    AN <= std_logic_vector(to_unsigned(segment_counter, 2));
+        end process;
+        
+        
+        nibble_shifting_process : process(segment_counter, C_shifted,C_input, PWM_shifted,PWM_value)
+        begin
+            case segment_counter is 
+                when 0 => 
+                    C_shifted <= C_input(15 downto 12);
+                    PWM_shifted <= PWM_value(15 downto 12);
+                when 1 =>
+                    C_shifted <= C_input (11 downto 8);
+                    PWM_shifted <= PWM_value(11 downto 8);
+        
+                when 2 =>
+                    C_shifted <= C_input(7 downto 4);
+                    PWM_shifted <= PWM_value(7 downto 4);
+        
+                when 3 =>
+                    C_shifted <= C_input(3 downto 0);
+                    PWM_shifted <= PWM_value(3 downto 0);
+             end case;   
+        end process;
+        
+        
+        current_c_process : process(C_shifted,current_c)
+        begin              
+            case C_shifted is
+            when "0000" => current_C <= "00000011"; -- '0'
+            when "0001" => current_C <= "10011111"; -- '1'
+            when "0010" => current_C <= "00100101"; -- '2'
+            when "0011" => current_C <= "00001101"; -- '3'
+            when "0100" => current_C <= "10011001"; -- '4'
+            when "0101" => current_C <= "01001001"; -- '5'
+            when "0110" => current_C <= "01000001"; -- '6'
+            when "0111" => current_C <= "00011111"; -- '7'
+            when "1000" => current_C <= "00000001"; -- '8'
+            when "1001" => current_C <= "00001001"; -- '9'
+            when others    => current_C <= "01100000"; --erorrcode
+            end case;
         end process;
         
     end Behavioral;
