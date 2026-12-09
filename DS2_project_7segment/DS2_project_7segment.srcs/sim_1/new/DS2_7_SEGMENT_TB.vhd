@@ -11,6 +11,10 @@ architecture Behavioral of DS2_7_SEGMENT_TB is
     signal C_input      : std_logic_vector (15 downto 0) := "0000000000000000";
     signal AN       : std_logic_vector (1 downto 0);
     signal C_output : std_logic_vector (7 downto 0);
+    
+    signal PWM_value : std_logic_vector (15 downto 0) := "1111111111111111";
+    
+    
 begin
     DUT : entity work.DS2_7_SEGMENT
     port map
@@ -19,15 +23,18 @@ begin
         chip_en  => chip_en,
         C_input  => C_input,
         AN       => AN,
-        C_output => C_output
+        C_output => C_output,
+        PWM_value => PWM_value
     );
 
     clk_process : process
     begin
         while now < 300 ns loop
             clk <= '0';
+            chip_en <= '1';
             wait for 5 ns;
             clk <= '1';
+            chip_en <= '0';
             wait for 5 ns;
         end loop;
         wait;
@@ -35,16 +42,17 @@ begin
 
     test_process : process
     begin
-        chip_en <= '1';
         C_input <= "0000000100100011";  -- 0 1 2 3
+        PWM_value <= "1111111111111111";
         wait for 100 ns;
 
         C_input <= "0100010101100111";  -- 4 5 6 7 
+        PWM_value <= "0111011101110111";
         wait for 100 ns;
          C_input <= "1000100111111111";  -- 8 9 invalid invalid
+         PWM_value <= "0011001100110011";
         wait for 100 ns;
 
-        chip_en <= '0';
         wait for 100 ns;
 
         wait;

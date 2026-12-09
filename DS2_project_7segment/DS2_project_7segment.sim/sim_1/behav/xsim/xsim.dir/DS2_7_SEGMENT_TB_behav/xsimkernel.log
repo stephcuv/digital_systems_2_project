@@ -1,7 +1,7 @@
-Running: xsim.dir/DS2_7_SEGMENT_TB_behav/xsimk -simmode gui -wdb DS2_7_SEGMENT_TB_behav.wdb -simrunnum 0 -socket 53717
+Running: xsim.dir/DS2_7_SEGMENT_TB_behav/xsimk -simmode gui -wdb DS2_7_SEGMENT_TB_behav.wdb -simrunnum 0 -socket 55235
 Design successfully loaded
-Design Loading Memory Usage: 196276 KB (Peak: 196328 KB)
-Design Loading CPU Usage: 1500 ms
+Design Loading Memory Usage: 196280 KB (Peak: 196332 KB)
+Design Loading CPU Usage: 1430 ms
 Simulation completed
-Simulation Memory Usage: 282112 KB (Peak: 335544 KB)
-Simulation CPU Usage: 1520 ms
+Simulation Memory Usage: 278016 KB (Peak: 335548 KB)
+Simulation CPU Usage: 1430 ms
