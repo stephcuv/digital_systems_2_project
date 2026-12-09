@@ -4,7 +4,7 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="71" Path="/home/stephcuv/Desktop/school/2026-2027/digital_systems/DS2_project_7segment/DS2_project_7segment.xpr">
+<Project Product="Vivado" Version="7" Minor="71" Path="/home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_project_7segment/DS2_project_7segment.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="ba41cb2c540240c195d63d2737491b40"/>
@@ -58,7 +58,7 @@
     <Option Name="IPUserFilesDir" Val="$PIPUSERFILESDIR"/>
     <Option Name="IPStaticSourceDir" Val="$PIPUSERFILESDIR/ipstatic"/>
     <Option Name="EnableBDX" Val="FALSE"/>
-    <Option Name="WTXSimLaunchSim" Val="6"/>
+    <Option Name="WTXSimLaunchSim" Val="12"/>
     <Option Name="WTModelSimLaunchSim" Val="0"/>
     <Option Name="WTQuestaLaunchSim" Val="0"/>
     <Option Name="WTIesLaunchSim" Val="0"/>
@@ -105,7 +105,7 @@
       <Filter Type="Constrs"/>
       <File Path="$PSRCDIR/constrs_1/imports/digital_systems/Basys-3-Master.xdc">
         <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/../Basys-3-Master.xdc"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../Basys-3-Master.xdc"/>
           <Attr Name="ImportTime" Val="1796215310"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
@@ -120,7 +120,7 @@
       <File Path="$PSRCDIR/sim_1/imports/new/clock_and_generic.vhd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../labo_3_1/labo_3_1.srcs/sim_1/new/clock_and_generic.vhd"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../labo_3_1/labo_3_1.srcs/sim_1/new/clock_and_generic.vhd"/>
           <Attr Name="ImportTime" Val="1795502470"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
