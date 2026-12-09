@@ -5,10 +5,14 @@ Digital systems project
 
 uart RX input → 4 bytes ontvangen 
 
+
+verzending data: start + stopbit
 byte opdeling
-byte 1 = segment 1 ….. byte 4 = segment 4
-msb van byte = 1 → 4 LSB zijn pwm waarde van segment
-msb van byte = 0 → 7 LSB binaire waarde van gekozen char
+byte 1 = segment 1 ….. byte 4 = segment 4 (nominaal)
+
+bit 8 - 7: aangeven welk segment wordt aangestuurd
+bit 6	 : volgende bits pwm of chars: 1 = pwm, 0 = chars
+bit 5 - 1: pwm value of char value 0-9 + a - f
 
 
 
