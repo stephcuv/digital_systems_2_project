@@ -2,9 +2,9 @@
 -- Company: 
 -- Engineer: 
 -- 
--- Create Date: 12/07/2026 08:47:12 AM
+-- Create Date: 12/10/2026 10:09:05 AM
 -- Design Name: 
--- Module Name: DS2_7_SEGMENT_TB - Behavioral
+-- Module Name: DS2_UART_RX_TB - Behavioral
 -- Project Name: 
 -- Target Devices: 
 -- Tool Versions: 
@@ -31,11 +31,11 @@ use IEEE.STD_LOGIC_1164.ALL;
 --library UNISIM;
 --use UNISIM.VComponents.all;
 
-entity DS2_7_SEGMENT_TB is
+entity DS2_UART_RX_TB is
     Port ( temp : in STD_LOGIC);
-end DS2_7_SEGMENT_TB;
+end DS2_UART_RX_TB;
 
-architecture Behavioral of DS2_7_SEGMENT_TB is
+architecture Behavioral of DS2_UART_RX_TB is
 
 begin
 
