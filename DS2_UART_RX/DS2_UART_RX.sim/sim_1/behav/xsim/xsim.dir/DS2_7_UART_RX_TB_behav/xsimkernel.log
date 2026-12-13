@@ -1,0 +1,4 @@
+Running: xsim.dir/DS2_7_UART_RX_TB_behav/xsimk -simmode gui -wdb DS2_7_UART_RX_TB_behav.wdb -simrunnum 0 -socket 54267
+Design successfully loaded
+Design Loading Memory Usage: 196276 KB (Peak: 196328 KB)
+Design Loading CPU Usage: 1270 ms
