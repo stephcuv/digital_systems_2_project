@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "8" -L "xil_defaultlib" -L "secureip" --snapshot "DS2_7_UART_RX_TB_behav" "xil_defaultlib.DS2_7_UART_RX_TB" -log "elaborate.log" 
