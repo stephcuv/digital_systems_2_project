@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../DS2_UART_RX.srcs/sources_1/new/DS2_UART_RX.vhd" \
+"../../../../DS2_UART_RX.srcs/sim_1/new/DS2_UART_RX_TB.vhd" \
+
+# Do not sort compile order
+nosort
