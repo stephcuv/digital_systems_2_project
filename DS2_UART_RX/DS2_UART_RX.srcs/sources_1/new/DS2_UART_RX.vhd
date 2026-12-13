@@ -101,7 +101,8 @@ begin
 
                 when stop_check_ok =>
                     clk_counter   <= 0;
-                    rx_data       <= shift_reg;                
+                    rx_data       <= shift_reg;  
+                    shift_reg     <= "00000000";              
                     rx_data_ready <= '1';
                     state         <= wait_05_bit;
 

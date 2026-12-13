@@ -54,19 +54,19 @@
 #endif
 typedef void (*funcp)(char *, char *);
 extern int main(int, char**);
-IKI_DLLESPEC extern void execute_11(char*, char *);
-IKI_DLLESPEC extern void execute_12(char*, char *);
 IKI_DLLESPEC extern void execute_10(char*, char *);
+IKI_DLLESPEC extern void execute_11(char*, char *);
+IKI_DLLESPEC extern void execute_9(char*, char *);
 IKI_DLLESPEC extern void transaction_0(char*, char*, unsigned, unsigned, unsigned);
 IKI_DLLESPEC extern void vhdl_transfunc_eventcallback(char*, char*, unsigned, unsigned, unsigned, char *);
-funcp funcTab[5] = {(funcp)execute_11, (funcp)execute_12, (funcp)execute_10, (funcp)transaction_0, (funcp)vhdl_transfunc_eventcallback};
+funcp funcTab[5] = {(funcp)execute_10, (funcp)execute_11, (funcp)execute_9, (funcp)transaction_0, (funcp)vhdl_transfunc_eventcallback};
 const int NumRelocateId= 5;
 
 void relocate(char *dp)
 {
 	iki_relocate(dp, "xsim.dir/DS2_7_UART_RX_TB_behav/xsim.reloc",  (void **)funcTab, 5);
-	iki_vhdl_file_variable_register(dp + 4560);
-	iki_vhdl_file_variable_register(dp + 4616);
+	iki_vhdl_file_variable_register(dp + 4536);
+	iki_vhdl_file_variable_register(dp + 4592);
 
 
 	/*Populate the transaction function pointer field in the whole net structure */
