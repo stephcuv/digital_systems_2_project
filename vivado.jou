@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Dec 10 10:13:32 2026
+# Process ID         : 9536
+# Current directory  : /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project
+# Command line       : vivado
+# Log file           : /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/vivado.log
+# Journal file       : /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/vivado.jou
+# Running On         : TD-Laptop
+# Platform           : Debian
+# Operating System   : Debian GNU/Linux 13 (trixie)
+# Processor Detail   : Intel(R) Core(TM) 7 240H
+# CPU Frequency      : 1379.887 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 33183 MB
+# Swap memory        : 33877 MB
+# Total Virtual      : 67060 MB
+# Available Virtual  : 51954 MB
+#-----------------------------------------------------------
+start_gui
