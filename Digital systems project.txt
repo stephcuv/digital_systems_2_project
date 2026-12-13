@@ -1,0 +1,20 @@
+
+Digital systems project
+
+7 segment aansturen adhv 4 ontvangen bytes van een computer 
+
+uart RX input → 4 bytes ontvangen 
+
+
+verzending data: start + stopbit
+byte opdeling
+byte 1 = segment 1 ….. byte 4 = segment 4 (nominaal)
+
+bit 8 - 7: aangeven welk segment wordt aangestuurd
+bit 6	 : volgende bits pwm of chars: 1 = pwm, 0 = chars
+bit 5 - 1: pwm value of char value 0-9 + a - f
+
+
+
+link naar github repo van project 
+https://github.com/stephcuv/digital_systems_2_project/tree/main
