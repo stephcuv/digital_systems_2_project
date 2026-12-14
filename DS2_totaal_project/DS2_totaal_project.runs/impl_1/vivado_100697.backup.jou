@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Dec 14 10:26:02 2026
+# Process ID         : 100697
+# Current directory  : /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/impl_1
+# Command line       : vivado -log DS2_totaal_project.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source DS2_totaal_project.tcl -notrace
+# Log file           : /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/impl_1/DS2_totaal_project.vdi
+# Journal file       : /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/impl_1/vivado.jou
+# Running On         : TD-Laptop
+# Platform           : Debian
+# Operating System   : Debian GNU/Linux 13 (trixie)
+# Processor Detail   : Intel(R) Core(TM) 7 240H
+# CPU Frequency      : 2141.611 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 33183 MB
+# Swap memory        : 33877 MB
+# Total Virtual      : 67060 MB
+# Available Virtual  : 48986 MB
+#-----------------------------------------------------------
+source DS2_totaal_project.tcl -notrace

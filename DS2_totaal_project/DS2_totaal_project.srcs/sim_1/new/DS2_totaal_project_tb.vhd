@@ -8,10 +8,9 @@ architecture Behavioral of DS2_totaal_project_tb is
     signal clk           : std_logic := '0';
     signal rx_pin        : std_logic := '1';
 
-    signal AN            : std_logic_vector (1 downto 0);
-    signal C_output      : std_logic_vector (7 downto 0);
-    signal rx_data       : std_logic_vector (7 downto 0);
-    signal rx_data_ready : std_logic;
+    signal AN            : std_logic_vector (3 downto 0);
+    signal seg           : std_logic_vector (6 downto 0);
+    signal dp            : std_logic;
 
     signal done : boolean := false;
 
@@ -26,11 +25,10 @@ begin
     port map
     (
         clk           => clk,
-        rx_pin        => rx_pin,
-        AN            => AN,
-        C_output      => C_output,
-        rx_data       => rx_data,
-        rx_data_ready => rx_data_ready
+        RsRx          => rx_pin,
+        an            => AN,
+        seg           => seg,
+        dp            => dp
     );
 
     clk_process : process

@@ -1,0 +1,93 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Mon Dec 14 10:26:21 2026
+| Host         : TD-Laptop running 64-bit Debian GNU/Linux 13 (trixie)
+| Command      : report_control_sets -verbose -file DS2_totaal_project_control_sets_placed.rpt
+| Design       : DS2_totaal_project
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    15 |
+|    Minimum number of control sets                        |    15 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    46 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    15 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     9 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     2 |
+| >= 16              |     1 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              15 |            7 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              32 |           11 |
+| Yes          | No                    | No                     |              75 |           20 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+--------------------------------+---------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |          Enable Signal         |         Set/Reset Signal        | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+--------------------------------+---------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | uart_rx/rx_data_ready_reg_1[0] |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | uart_rx/E[3]                   |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | uart_rx/E[2]                   |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | uart_rx/E[1]                   |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | uart_rx/rx_data_ready_reg_1[2] |                                 |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | uart_rx/rx_data_ready_reg_1[3] |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | uart_rx/rx_data_ready_reg_1[1] |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | clk_div/chip_en                |                                 |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | uart_rx/E[0]                   |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG |                                | uart_rx/shift_reg[7]_i_1_n_0    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | uart_rx/shift_reg[7]_i_1_n_0   |                                 |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG |                                | uart_rx/clk_counter[10]_i_1_n_0 |                4 |             11 |         2.75 |
+|  clk_IBUF_BUFG |                                | clk_div/chip_en_i_1_n_0         |                4 |             14 |         3.50 |
+|  clk_IBUF_BUFG |                                |                                 |                7 |             15 |         2.14 |
+|  clk_IBUF_BUFG | bytes_4_ready_reg_n_0          |                                 |                6 |             32 |         5.33 |
++----------------+--------------------------------+---------------------------------+------------------+----------------+--------------+
+
+

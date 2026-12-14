@@ -39,7 +39,7 @@
             clk      : in STD_LOGIC;
             chip_en  : in STD_LOGIC;
             
-            AN      :  out STD_LOGIC_VECTOR (1 downto 0) := "00";
+            AN      :  out STD_LOGIC_VECTOR (3 downto 0) := "0000";
             
             PWM_value : in std_logic_vector (15 downto 0) := "0000000000000000";
             
@@ -91,7 +91,7 @@
                      else 
                         C_output <= "11111111";
                     end if;
-                    AN <= std_logic_vector(to_unsigned(segment_counter, 2));
+                    AN <= std_logic_vector(to_unsigned(segment_counter, 4));
         end process;
         
         
@@ -119,16 +119,21 @@
         current_c_process : process(C_shifted,current_c)
         begin              
             case C_shifted is
-            when "0000" => current_C <= "00000011"; -- '0'
-            when "0001" => current_C <= "10011111"; -- '1'
-            when "0010" => current_C <= "00100101"; -- '2'
-            when "0011" => current_C <= "00001101"; -- '3'
-            when "0100" => current_C <= "10011001"; -- '4'
-            when "0101" => current_C <= "01001001"; -- '5'
-            when "0110" => current_C <= "01000001"; -- '6'
-            when "0111" => current_C <= "00011111"; -- '7'
-            when "1000" => current_C <= "00000001"; -- '8'
-            when "1001" => current_C <= "00001001"; -- '9'
+            when "0000" => current_C <= "00000011"; -- 0
+            when "0001" => current_C <= "10011111"; -- 1
+            when "0010" => current_C <= "00100101"; -- 2
+            when "0011" => current_C <= "00001101"; -- 3
+            when "0100" => current_C <= "10011001"; -- 4
+            when "0101" => current_C <= "01001001"; -- 5
+            when "0110" => current_C <= "01000001"; -- 6
+            when "0111" => current_C <= "00011111"; -- 7
+            when "1000" => current_C <= "00000001"; -- 8
+            when "1001" => current_C <= "00001001"; -- 9
+            when "1010" => current_C <= "00010001"; -- a
+            when "1011" => current_C <= "11100001"; -- b
+            when "1100" => current_C <= "01100011"; -- c
+            when "1101" => current_C <= "10000101"; -- d
+            when "1111" => current_C <= "01110001"; -- f 
             when others    => current_C <= "01100000"; --erorrcode
             end case;
         end process;
