@@ -10,45 +10,43 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="702.201585 us"></ZoomStartTime>
-      <ZoomEndTime time="778.018684 us"></ZoomEndTime>
+      <ZoomStartTime time="71.180728 us"></ZoomStartTime>
+      <ZoomEndTime time="174.430655 us"></ZoomEndTime>
       <Cursor1Time time="592.945000 us"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="240"></NameColumnWidth>
-      <ValueColumnWidth column_width="78"></ValueColumnWidth>
+      <ValueColumnWidth column_width="74"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="7" />
+   <WVObjectSize size="8" />
    <wvobject type="logic" fp_name="/DS2_totaal_project_tb/clk">
       <obj_property name="ElementShortName">clk</obj_property>
       <obj_property name="ObjectShortName">clk</obj_property>
    </wvobject>
-   <wvobject type="logic" fp_name="/DS2_totaal_project_tb/rx_pin">
-      <obj_property name="ElementShortName">rx_pin</obj_property>
-      <obj_property name="ObjectShortName">rx_pin</obj_property>
+   <wvobject type="logic" fp_name="/DS2_totaal_project_tb/DUT/RsRx">
+      <obj_property name="ElementShortName">RsRx</obj_property>
+      <obj_property name="ObjectShortName">RsRx</obj_property>
    </wvobject>
    <wvobject type="array" fp_name="/DS2_totaal_project_tb/DUT/uart_rx/shift_reg">
       <obj_property name="ElementShortName">shift_reg[7:0]</obj_property>
       <obj_property name="ObjectShortName">shift_reg[7:0]</obj_property>
-      <obj_property name="isExpanded"></obj_property>
    </wvobject>
-   <wvobject type="array" fp_name="/DS2_totaal_project_tb/AN">
-      <obj_property name="ElementShortName">AN[3:0]</obj_property>
-      <obj_property name="ObjectShortName">AN[3:0]</obj_property>
-      <obj_property name="isExpanded"></obj_property>
-   </wvobject>
-   <wvobject type="array" fp_name="/DS2_totaal_project_tb/DUT/seg_display/C_input">
+   <wvobject type="array" fp_name="/DS2_totaal_project_tb/DUT/C_input">
       <obj_property name="ElementShortName">C_input[15:0]</obj_property>
       <obj_property name="ObjectShortName">C_input[15:0]</obj_property>
-      <obj_property name="CustomSignalColor">#E0FFFF</obj_property>
-      <obj_property name="UseCustomSignalColor">true</obj_property>
    </wvobject>
-   <wvobject type="array" fp_name="/DS2_totaal_project_tb/DUT/seg_display/C_output">
-      <obj_property name="ElementShortName">C_output[7:0]</obj_property>
-      <obj_property name="ObjectShortName">C_output[7:0]</obj_property>
-      <obj_property name="CustomSignalColor">#800080</obj_property>
-      <obj_property name="UseCustomSignalColor">true</obj_property>
-      <obj_property name="isExpanded"></obj_property>
+   <wvobject type="array" fp_name="/DS2_totaal_project_tb/DUT/PWM_value">
+      <obj_property name="ElementShortName">PWM_value[15:0]</obj_property>
+      <obj_property name="ObjectShortName">PWM_value[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/DS2_totaal_project_tb/DUT/seg">
+      <obj_property name="ElementShortName">seg[6:0]</obj_property>
+      <obj_property name="ObjectShortName">seg[6:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/DS2_totaal_project_tb/DUT/dp">
+      <obj_property name="ElementShortName">dp</obj_property>
+      <obj_property name="ObjectShortName">dp</obj_property>
    </wvobject>
    <wvobject type="other" fp_name="/DS2_totaal_project_tb/done">
       <obj_property name="ElementShortName">done</obj_property>

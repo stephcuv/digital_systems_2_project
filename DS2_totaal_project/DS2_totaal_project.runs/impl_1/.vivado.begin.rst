@@ -33,3 +33,13 @@
     <Process Command="vivado" Owner="stephcuv" Host="TD-Laptop" Pid="125544" HostCore="16" HostMemory="32405464">
     </Process>
 </ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="stephcuv" Host="TD-Laptop" Pid="194334" HostCore="16" HostMemory="32405464">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="stephcuv" Host="TD-Laptop" Pid="211316" HostCore="16" HostMemory="32405464">
+    </Process>
+</ProcessHandle>
