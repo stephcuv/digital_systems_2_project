@@ -56,7 +56,7 @@ begin
         wait for 1280 ns;
 
         C_input <= "0000000100100011";  -- 0 1 2 3, different PWM per digit
-        PWM_value <= "1111000001110011";
+        PWM_value <= "0000000000000000";
         wait for 1280 ns;
 
         done <= true;
