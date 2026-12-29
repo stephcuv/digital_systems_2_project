@@ -21,7 +21,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/impl_1'
+HD_PWD='/home/stephcuv/Downloads/DS2_totaal_project_fixed/DS2_totaal_project/DS2_totaal_project.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

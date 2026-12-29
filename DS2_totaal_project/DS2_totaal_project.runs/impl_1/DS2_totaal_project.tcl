@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "/home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/impl_1/DS2_totaal_project.tcl"
+  variable script "/home/stephcuv/Downloads/DS2_totaal_project_fixed/DS2_totaal_project/DS2_totaal_project.runs/impl_1/DS2_totaal_project.tcl"
   variable category "vivado_impl"
 }
 
@@ -97,9 +97,8 @@ proc step_failed { step } {
 OPTRACE "impl_1" END { }
 }
 
-set_msg_config -id {Common 17-41} -limit 10000000
-set_msg_config -id {HDL 9-1061} -limit 100000
-set_msg_config -id {HDL 9-1654} -limit 100000
+set_msg_config -id {Synth 8-256} -limit 10000
+set_msg_config -id {Synth 8-638} -limit 10000
 
 OPTRACE "impl_1" START { ROLLUP_1 }
 OPTRACE "Phase: Write Bitstream" START { ROLLUP_AUTO }
@@ -108,12 +107,13 @@ start_step write_bitstream
 set ACTIVE_STEP write_bitstream
 set rc [catch {
   create_msg_db write_bitstream.pb
+  set_param checkpoint.writeSynthRtdsInDcp 1
   set_param chipscope.maxJobs 4
-  set_param xicom.use_bs_reader 1
   set_param general.usePosixSpawnForFork 1
+  set_param synth.incrementalSynthesisCache ./.Xil/Vivado-23737-TD-Laptop/incrSyn
   set_param runs.launchOptions { -jobs 16  }
   open_checkpoint DS2_totaal_project_routed.dcp
-  set_property webtalk.parent_dir /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.cache/wt [current_project]
+  set_property webtalk.parent_dir /home/stephcuv/Downloads/DS2_totaal_project_fixed/DS2_totaal_project/DS2_totaal_project.cache/wt [current_project]
 set_property TOP DS2_totaal_project [current_fileset]
 OPTRACE "read constraints: write_bitstream" START { }
 OPTRACE "read constraints: write_bitstream" END { }

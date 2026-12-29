@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-| Date         : Mon Dec 14 18:15:10 2026
+| Date         : Tue Dec 29 13:55:28 2026
 | Host         : TD-Laptop running 64-bit Debian GNU/Linux 13 (trixie)
 | Command      : report_control_sets -verbose -file DS2_totaal_project_control_sets_placed.rpt
 | Design       : DS2_totaal_project
@@ -60,8 +60,8 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | No           | No                    | No                     |              15 |            6 |
 | No           | No                    | Yes                    |               0 |            0 |
-| No           | Yes                   | No                     |              32 |           13 |
-| Yes          | No                    | No                     |              75 |           17 |
+| No           | Yes                   | No                     |              32 |           10 |
+| Yes          | No                    | No                     |              75 |           18 |
 | Yes          | No                    | Yes                    |               0 |            0 |
 | Yes          | Yes                   | No                     |               0 |            0 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
@@ -70,24 +70,24 @@ Table of Contents
 4. Detailed Control Set Information
 -----------------------------------
 
-+----------------+--------------------------------+---------------------------------+------------------+----------------+--------------+
-|  Clock Signal  |          Enable Signal         |         Set/Reset Signal        | Slice Load Count | Bel Load Count | Bels / Slice |
-+----------------+--------------------------------+---------------------------------+------------------+----------------+--------------+
-|  clk_IBUF_BUFG | uart_rx/E[0]                   |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | uart_rx/E[2]                   |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | uart_rx/E[1]                   |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | uart_rx/rx_data_ready_reg_1[2] |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | uart_rx/rx_data_ready_reg_1[3] |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | clk_div/chip_en                |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | uart_rx/rx_data_ready_reg_1[0] |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | uart_rx/rx_data_ready_reg_1[1] |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | uart_rx/E[3]                   |                                 |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG |                                | uart_rx/shift_reg[7]_i_1_n_0    |                3 |              7 |         2.33 |
-|  clk_IBUF_BUFG | uart_rx/shift_reg[7]_i_1_n_0   |                                 |                2 |              7 |         3.50 |
-|  clk_IBUF_BUFG |                                | uart_rx/clk_counter[10]_i_1_n_0 |                6 |             11 |         1.83 |
-|  clk_IBUF_BUFG |                                | clk_div/chip_en_i_1_n_0         |                4 |             14 |         3.50 |
-|  clk_IBUF_BUFG |                                |                                 |                6 |             15 |         2.50 |
-|  clk_IBUF_BUFG | bytes_4_ready_reg_n_0          |                                 |                6 |             32 |         5.33 |
-+----------------+--------------------------------+---------------------------------+------------------+----------------+--------------+
++----------------+-----------------------------------+---------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |           Enable Signal           |         Set/Reset Signal        | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+-----------------------------------+---------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | collector/PWM_pending[7]_i_1_n_0  |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | collector/C_pending[7]_i_1_n_0    |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | collector/C_pending[3]_i_1_n_0    |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | collector/C_pending[15]_i_1_n_0   |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | collector/PWM_pending[3]_i_1_n_0  |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | collector/PWM_pending[11]_i_1_n_0 |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | collector/PWM_pending[15]_i_1_n_0 |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | collector/C_pending[11]_i_1_n_0   |                                 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | clk_div/chip_en                   |                                 |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG |                                   | uart_rx/rx_data_ready_i_1_n_0   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | uart_rx/rx_data_ready_i_1_n_0     |                                 |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG |                                   | uart_rx/clk_counter[10]_i_1_n_0 |                4 |             11 |         2.75 |
+|  clk_IBUF_BUFG |                                   | clk_div/chip_en_i_1_n_0         |                4 |             14 |         3.50 |
+|  clk_IBUF_BUFG |                                   |                                 |                6 |             15 |         2.50 |
+|  clk_IBUF_BUFG | collector/bytes_4_ready           |                                 |                6 |             32 |         5.33 |
++----------------+-----------------------------------+---------------------------------+------------------+----------------+--------------+
 
 

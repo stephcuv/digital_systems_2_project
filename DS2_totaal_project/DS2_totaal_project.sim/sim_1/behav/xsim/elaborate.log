@@ -5,18 +5,4 @@ Running: /home/stephcuv/vivado/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab --incr 
 Using 8 slave threads.
 Starting static elaboration
 Completed static elaboration
-Starting simulation data flow analysis
-Completed simulation data flow analysis
-Time Resolution for simulation is 1ps
-Compiling package std.standard
-Compiling package std.textio
-Compiling package ieee.std_logic_1164
-Compiling package ieee.numeric_std
-Compiling architecture behavioral of entity xil_defaultlib.DS2_UART_RX [ds2_uart_rx_default]
-Compiling architecture rtl of entity xil_defaultlib.data_collector [data_collector_default]
-Compiling architecture behavioral of entity xil_defaultlib.clock_and_generic [\clock_and_generic(required_freq...]
-Compiling architecture behavioral of entity xil_defaultlib.DS2_7_SEGMENT [ds2_7_segment_default]
-Compiling architecture rtl of entity xil_defaultlib.output_decoder [output_decoder_default]
-Compiling architecture rtl of entity xil_defaultlib.DS2_totaal_project [\DS2_totaal_project(required_fre...]
-Compiling architecture behavioral of entity xil_defaultlib.ds2_totaal_project_tb
-Built simulation snapshot DS2_totaal_project_tb_behav
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
