@@ -1,7 +1,7 @@
 Vivado Simulator v2025.2
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
-Running: /home/stephcuv/vivado/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L secureip --snapshot output_decoder_tb_behav xil_defaultlib.output_decoder_tb -log elaborate.log 
+Running: /home/stephcuv/VIVADO/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L secureip --snapshot DS2_7_SEGMENT_TB_behav xil_defaultlib.DS2_7_SEGMENT_TB -log elaborate.log 
 Using 8 slave threads.
 Starting static elaboration
 Completed static elaboration
@@ -11,6 +11,7 @@ Time Resolution for simulation is 1ps
 Compiling package std.standard
 Compiling package std.textio
 Compiling package ieee.std_logic_1164
-Compiling architecture rtl of entity xil_defaultlib.output_decoder [output_decoder_default]
-Compiling architecture sim of entity xil_defaultlib.output_decoder_tb
-Built simulation snapshot output_decoder_tb_behav
+Compiling package ieee.numeric_std
+Compiling architecture behavioral of entity xil_defaultlib.DS2_7_SEGMENT [ds2_7_segment_default]
+Compiling architecture behavioral of entity xil_defaultlib.ds2_7_segment_tb
+ERROR: [XSIM 43-3238] Failed to link the design.

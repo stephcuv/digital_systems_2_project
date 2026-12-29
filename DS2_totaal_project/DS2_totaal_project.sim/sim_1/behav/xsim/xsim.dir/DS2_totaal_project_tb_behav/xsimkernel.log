@@ -1,4 +1,0 @@
-Running: xsim.dir/DS2_totaal_project_tb_behav/xsimk -simmode gui -wdb DS2_totaal_project_tb_behav.wdb -simrunnum 0 -socket 36791
-Design successfully loaded
-Design Loading Memory Usage: 196324 KB (Peak: 196376 KB)
-Design Loading CPU Usage: 1260 ms
