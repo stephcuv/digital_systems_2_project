@@ -13,7 +13,7 @@ entity output_decoder is
     );
 end output_decoder;
 
-architecture rtl of output_decoder is
+    architecture rtl of output_decoder is
 begin
 
     seg(0) <= C_output(7);

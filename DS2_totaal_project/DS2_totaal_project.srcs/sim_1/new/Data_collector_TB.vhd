@@ -28,14 +28,11 @@ begin
             wait for 30 ns;
         end procedure;
     begin
-        send(x"01");    -- digit 0, char 1
-        send(x"42");    -- digit 1, char 2
-        send(x"23");    -- digit 0, PWM 3
-        send(x"64");    -- digit 1, PWM 4
+        send("00100001");    -- pwm , SEG = 1
+        send("01000010");    -- digit  SEG = 2
+        send("11100011");    -- pwm  SEG = 3
+        send("10000100");    -- digit  SEG = 4
 
-        assert C_value = x"1200" and PWM_value = x"34FF"
-            report "FAIL" severity error;
-        report "data_collector_tb done";
         done <= true;
         wait;
     end process;

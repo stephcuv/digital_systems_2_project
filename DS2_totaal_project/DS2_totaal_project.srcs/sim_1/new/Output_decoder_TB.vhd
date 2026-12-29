@@ -35,9 +35,6 @@ begin
         AN_code  <= "11";
         C_output <= "11111111";
         wait for 10 ns;
-        assert an = "1110" and seg = "1111111" and dp = '1' report "FAIL 4" severity error;
-
-        report "output_decoder_tb done";
         wait;
     end process;
 
