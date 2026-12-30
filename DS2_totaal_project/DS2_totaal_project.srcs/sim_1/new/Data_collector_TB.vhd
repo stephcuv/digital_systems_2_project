@@ -1,0 +1,40 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity data_collector_tb is
+end data_collector_tb;
+
+architecture sim of data_collector_tb is
+    signal clk           : std_logic := '0';
+    signal rx_data       : std_logic_vector (7 downto 0) := x"00";
+    signal rx_data_ready : std_logic := '0';
+    signal C_value       : std_logic_vector (15 downto 0);
+    signal PWM_value     : std_logic_vector (15 downto 0);
+    signal done          : boolean := false;
+begin
+
+    DUT : entity work.data_collector
+    port map (clk, rx_data, rx_data_ready, C_value, PWM_value);
+
+    clk <= not clk after 5 ns when not done else '0';    -- clock stops when done
+
+    test : process
+        procedure send (b : in std_logic_vector (7 downto 0)) is
+        begin
+            rx_data       <= b;
+            rx_data_ready <= '1';
+            wait for 10 ns;         -- one clock
+            rx_data_ready <= '0';
+            wait for 30 ns;
+        end procedure;
+    begin
+        send("00100001");    -- pwm , SEG = 1
+        send("01000010");    -- digit  SEG = 2
+        send("11100011");    -- pwm  SEG = 3
+        send("10000100");    -- digit  SEG = 4
+
+        done <= true;
+        wait;
+    end process;
+
+end sim;

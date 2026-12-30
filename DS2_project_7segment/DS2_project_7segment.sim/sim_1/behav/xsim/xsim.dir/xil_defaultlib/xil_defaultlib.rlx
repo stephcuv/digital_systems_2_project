@@ -2,5 +2,9 @@
 2020.2
 Nov 14 2025
 12:36:23
+<<<<<<< HEAD
 /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_project_7segment/DS2_project_7segment.srcs/sim_1/new/DS2_7_SEGMENT_TB.vhd,1798586986,vhdl,,,,ds2_7_segment_tb,,,,,,,,
+=======
+/home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_project_7segment/DS2_project_7segment.srcs/sim_1/new/DS2_7_SEGMENT_TB.vhd,1798494203,vhdl,,,,ds2_7_segment_tb,,,,,,,,
+>>>>>>> origin/blockdiagram
 /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_project_7segment/DS2_project_7segment.srcs/sources_1/new/DS2_7_SEGMENT.vhd,1798494098,vhdl,/home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_project_7segment/DS2_project_7segment.srcs/sim_1/new/DS2_7_SEGMENT_TB.vhd,,,ds2_7_segment,,,,,,,,
