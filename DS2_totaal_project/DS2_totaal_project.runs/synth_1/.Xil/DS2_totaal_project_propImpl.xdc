@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:/home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/constrs_1/imports/digital_systems/Basys-3-Master.xdc rfile:../../../DS2_totaal_project.srcs/constrs_1/imports/digital_systems/Basys-3-Master.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:/home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/constrs_1/imports/digital_systems/Basys-3-Master.xdc rfile:../../../DS2_totaal_project.srcs/constrs_1/imports/digital_systems/Basys-3-Master.xdc id:1} [current_design]
 set_property src_info {type:XDC file:1 line:7 export:INPUT save:INPUT read:READ} [current_design]
 set_property PACKAGE_PIN W5 [get_ports clk]
 set_property src_info {type:XDC file:1 line:82 export:INPUT save:INPUT read:READ} [current_design]
@@ -27,7 +27,3 @@ set_property src_info {type:XDC file:1 line:106 export:INPUT save:INPUT read:REA
 set_property PACKAGE_PIN W4 [get_ports {an[3]}]
 set_property src_info {type:XDC file:1 line:267 export:INPUT save:INPUT read:READ} [current_design]
 set_property PACKAGE_PIN B18 [get_ports RsRx]
-set_property src_info {type:XDC file:1 line:269 export:INPUT save:INPUT read:READ} [current_design]
-set_property PACKAGE_PIN A18 [get_ports RsTx]
-set_property src_info {type:XDC file:1 line:270 export:INPUT save:INPUT read:READ} [current_design]
-set_property IOSTANDARD LVCMOS33 [get_ports RsTx]

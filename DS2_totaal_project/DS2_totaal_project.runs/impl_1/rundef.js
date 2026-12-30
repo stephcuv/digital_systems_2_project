@@ -13,9 +13,9 @@ var WshShell = new ActiveXObject( "WScript.Shell" );
 var ProcEnv = WshShell.Environment( "Process" );
 var PathVal = ProcEnv("PATH");
 if ( PathVal.length == 0 ) {
-  PathVal = "/home/stephcuv/vivado/2025.2/Vitis/bin:/home/stephcuv/vivado/2025.2/Vivado/ids_lite/ISE/bin/lin64;/home/stephcuv/vivado/2025.2/Vivado/bin;";
+  PathVal = "/home/stephcuv/VIVADO/2025.2/Vitis/bin:/home/stephcuv/VIVADO/2025.2/Vivado/ids_lite/ISE/bin/lin64;/home/stephcuv/VIVADO/2025.2/Vivado/bin;";
 } else {
-  PathVal = "/home/stephcuv/vivado/2025.2/Vitis/bin:/home/stephcuv/vivado/2025.2/Vivado/ids_lite/ISE/bin/lin64;/home/stephcuv/vivado/2025.2/Vivado/bin;" + PathVal;
+  PathVal = "/home/stephcuv/VIVADO/2025.2/Vitis/bin:/home/stephcuv/VIVADO/2025.2/Vivado/ids_lite/ISE/bin/lin64;/home/stephcuv/VIVADO/2025.2/Vivado/bin;" + PathVal;
 }
 
 ProcEnv("PATH") = PathVal;
@@ -28,7 +28,7 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 // pre-commands:
-ISETouchFile( "write_bitstream", "begin" );
+ISETouchFile( "init_design", "begin" );
 ISEStep( "vivado",
          "-log DS2_totaal_project.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source DS2_totaal_project.tcl -notrace" );
 

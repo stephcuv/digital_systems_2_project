@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "/home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/synth_1/DS2_totaal_project.tcl"
+  variable script "/home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/synth_1/DS2_totaal_project.tcl"
   variable category "vivado_synth"
 }
 
@@ -56,31 +56,33 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param chipscope.maxJobs 4
-set_param xicom.use_bs_reader 1
+set_param checkpoint.writeSynthRtdsInDcp 1
+set_param chipscope.maxJobs 6
 set_param general.usePosixSpawnForFork 1
-set_msg_config -id {Common 17-41} -limit 10000000
+set_param synth.incrementalSynthesisCache ./.Xil/Vivado-118206-TDdesktop/incrSyn
 set_msg_config -id {HDL 9-1061} -limit 100000
 set_msg_config -id {HDL 9-1654} -limit 100000
+set_msg_config -id {Synth 8-256} -limit 10000
+set_msg_config -id {Synth 8-638} -limit 10000
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a35tcpg236-1
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.cache/wt [current_project]
-set_property parent.project_path /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.xpr [current_project]
+set_property webtalk.parent_dir /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.cache/wt [current_project]
+set_property parent.project_path /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.xpr [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language VHDL [current_project]
-set_property ip_output_repo /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.cache/ip [current_project]
+set_property ip_output_repo /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/sources_1/imports/digital_systems/digital_systems_2_project/DS2_project_7segment/DS2_project_7segment.srcs/sources_1/new/DS2_7_SEGMENT.vhd
-  /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/sources_1/imports/digital_systems/digital_systems_2_project/DS2_UART_RX/DS2_UART_RX.srcs/sources_1/new/DS2_UART_RX.vhd
-  /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/sources_1/imports/digital_systems/labo_3_1/labo_3_1.srcs/sim_1/new/clock_and_generic.vhd
-  /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/sources_1/new/DS2_totaal_project.vhd
+  /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/sources_1/imports/digital_systems/digital_systems_2_project/DS2_project_7segment/DS2_project_7segment.srcs/sources_1/new/DS2_7_SEGMENT.vhd
+  /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/sources_1/imports/digital_systems/digital_systems_2_project/DS2_UART_RX/DS2_UART_RX.srcs/sources_1/new/DS2_UART_RX.vhd
+  /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/sources_1/imports/digital_systems/labo_3_1/labo_3_1.srcs/sim_1/new/clock_and_generic.vhd
+  /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/sources_1/new/DS2_totaal_project.vhd
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -91,12 +93,12 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/constrs_1/imports/digital_systems/Basys-3-Master.xdc
-set_property used_in_implementation false [get_files /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/constrs_1/imports/digital_systems/Basys-3-Master.xdc]
+read_xdc /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/constrs_1/imports/digital_systems/Basys-3-Master.xdc
+set_property used_in_implementation false [get_files /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/constrs_1/imports/digital_systems/Basys-3-Master.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental /home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/utils_1/imports/synth_1/DS2_totaal_project.dcp
+read_checkpoint -auto_incremental -incremental /home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.srcs/utils_1/imports/synth_1/DS2_totaal_project.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

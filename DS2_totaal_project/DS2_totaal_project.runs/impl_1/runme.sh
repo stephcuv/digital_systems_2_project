@@ -8,9 +8,9 @@
 # 
 
 if [ -z "$PATH" ]; then
-  PATH=/home/stephcuv/vivado/2025.2/Vitis/bin:/home/stephcuv/vivado/2025.2/Vivado/ids_lite/ISE/bin/lin64:/home/stephcuv/vivado/2025.2/Vivado/bin
+  PATH=/home/stephcuv/VIVADO/2025.2/Vitis/bin:/home/stephcuv/VIVADO/2025.2/Vivado/ids_lite/ISE/bin/lin64:/home/stephcuv/VIVADO/2025.2/Vivado/bin
 else
-  PATH=/home/stephcuv/vivado/2025.2/Vitis/bin:/home/stephcuv/vivado/2025.2/Vivado/ids_lite/ISE/bin/lin64:/home/stephcuv/vivado/2025.2/Vivado/bin:$PATH
+  PATH=/home/stephcuv/VIVADO/2025.2/Vitis/bin:/home/stephcuv/VIVADO/2025.2/Vivado/ids_lite/ISE/bin/lin64:/home/stephcuv/VIVADO/2025.2/Vivado/bin:$PATH
 fi
 export PATH
 
@@ -21,7 +21,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/stephcuv/Desktop/school/2026-2027/digital_systems/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/impl_1'
+HD_PWD='/home/stephcuv/Desktop/vivado/digital_systems_2_project/DS2_totaal_project/DS2_totaal_project.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -38,7 +38,7 @@ EAStep()
 }
 
 # pre-commands:
-/bin/touch .write_bitstream.begin.rst
+/bin/touch .init_design.begin.rst
 EAStep vivado -log DS2_totaal_project.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source DS2_totaal_project.tcl -notrace
 
 

@@ -1,7 +1,7 @@
 -------------------------------------
 | Tool Version : Vivado v.2025.2
-| Date         : Mon Dec 14 18:15:08 2026
-| Host         : TD-Laptop
+| Date         : Wed Dec 30 04:33:06 2026
+| Host         : TDdesktop
 | Design       : design_1
 | Device       : xc7a35t-cpg236-1--
 -------------------------------------

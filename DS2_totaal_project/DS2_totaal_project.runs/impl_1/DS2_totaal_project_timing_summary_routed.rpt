@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-| Date         : Mon Dec 14 18:15:28 2026
-| Host         : TD-Laptop running 64-bit Debian GNU/Linux 13 (trixie)
+| Date         : Wed Dec 30 04:33:14 2026
+| Host         : TDdesktop running 64-bit Debian GNU/Linux 13 (trixie)
 | Command      : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file DS2_totaal_project_timing_summary_routed.rpt -pb DS2_totaal_project_timing_summary_routed.pb -rpx DS2_totaal_project_timing_summary_routed.rpx -warn_on_violation
 | Design       : DS2_totaal_project
 | Device       : 7a35t-cpg236
